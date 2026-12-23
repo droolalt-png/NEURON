@@ -1,0 +1,4 @@
+# Results
+Dr. Lee ran 100 trials (see Fig. 2). Accuracy was 81.2% across all trials.
+
+The small sample limits generalization, as Jones et al. (2021) noted.

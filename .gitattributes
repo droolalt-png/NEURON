@@ -1,0 +1,4 @@
+# Text files are stored with LF. Tests that need CRLF write it themselves.
+* text=auto eol=lf
+*.json -text
+*.sql -text
