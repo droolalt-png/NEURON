@@ -85,8 +85,13 @@ class OfflineVerifier:
         self.last_completion: str | None = None
 
     def generate(self, system: str, user: str, response_model):
+        # Only the claims sent: the injection gate fails some before any verifier sees them. The last
+        # heading is the pipeline's own, because the JSON under it has no real line breaks.
+        research = user.rsplit("\n## PROVISIONAL RESEARCH\n", 1)[1]
+        sent = json.JSONDecoder().raw_decode(research, research.index("{"))[0]
         results = []
-        for claim_id, (statement, source_id) in self.shared.claims.items():
+        for claim_id in (claim["claim_id"] for claim in sent["claims"]):
+            statement, source_id = self.shared.claims[claim_id]
             if claim_id in self.shared.unrelated:
                 results.append({"claim_id": claim_id, "status": "FAIL", "rationale":
                                 "Offline stand-in: no sentence in this source shares a word with the question."})
