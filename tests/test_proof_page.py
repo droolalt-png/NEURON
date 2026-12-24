@@ -190,7 +190,7 @@ class ProofPageTests(unittest.TestCase):
         with contextlib.redirect_stdout(out):
             self.assertEqual(main(["--root", str(self.root)]), 0)   # no run named: the newest one
         page = folder / "proof.html"
-        self.assertIn(str(page), out.getvalue())
+        self.assertIn(str(page.resolve()), out.getvalue())   # Windows may hand out a short temp path
         self.assertEqual(_Page(page.read_text(encoding="utf-8")).marked("E1"),
                          "Accuracy was 81.2% across all trials.")
         self.assertEqual({p.name: p.read_bytes() for p in folder.iterdir() if p != page}, before)
