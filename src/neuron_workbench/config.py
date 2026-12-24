@@ -234,6 +234,12 @@ def jev_ollama_model(config: AppConfig, model: str | None = None) -> str:
 
 
 def default_config_path(root: Path) -> Path:
-    """The owner's ``config/models.toml`` when present (as the desktop uses), else the example."""
-    local = Path("config/models.toml")
-    return local if (root / local).is_file() else Path("config/models.example.toml")
+    """The owner's ``config/models.toml`` when present (as the desktop uses), else the example.
+
+    The public repo has no config folder: there the same two files sit at the top of the checkout.
+    """
+    example = Path("config/models.example.toml")
+    for path in (Path("config/models.toml"), example, Path("models.toml"), Path("models.example.toml")):
+        if (root / path).is_file():
+            return path
+    return example

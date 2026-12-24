@@ -24,5 +24,9 @@ jobs:
         run: python -m pytest -q
       - name: Offline demo, end to end
         run: neuron-run "What accuracy was measured?" examples/paper.txt
+      - name: Proof page of that run
+        run: neuron-proof
+      - name: Planted bad claims
+        run: neuron-planted
       - name: Citation command
         run: neuron-cite examples/paper.txt

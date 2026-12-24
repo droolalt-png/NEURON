@@ -1,0 +1,443 @@
+{
+ "about": "Invented passages, claims and labels, written for this test. No real study is described. Labels were committed before the counting code.",
+ "passages": {
+  "naps": "We studied 64 night-shift nurses over three weeks. Half took a 20-minute nap before each shift; the other half kept their usual routine. Nurses who napped recalled 14.2 of 20 words, compared with 11.8 of 20 in the usual-routine group. Napping may also reduce errors on a medication-checking task, although this difference was small. Reaction times did not differ between the groups. We aim to test longer naps in a larger trial. The study ran at a single hospital, so the results might not hold for other shift workers.",
+  "soil": "Cover crops were grown on 12 of 24 test fields for four winters. Fields with cover crops lost 31% less topsoil than bare fields. Earthworm counts rose from 9 to 15 per square metre under cover crops and stayed flat on bare fields. Clay fields sometimes held more water in spring, which could delay planting. Wheat yield was unchanged in the first two years. The goal of this project is to cut fertiliser use by half. Costs were recorded for only 5 farms.",
+  "model": "We fine-tuned the open model Larkspur-3B on 9,000 labelled support tickets. Larkspur-3B sorted 88.4% of held-out tickets correctly, against 79.1% for keyword rules. On tickets under ten words, the keyword rules were more accurate than Larkspur-3B. Most errors involved tickets with two separate requests. Our results suggest that small models can handle routine sorting. We hope to extend the system to phone calls. Running cost was not measured.",
+  "bikes": "The city added 18 km of protected bike lanes in 2021. Weekday bike trips on those streets rose from 2,300 to 3,900 within one year. Reported bike injuries per 10,000 trips fell from 4.1 to 2.6. Car travel times rose by 40 seconds on average during the evening rush. Shops on two streets reported lower sales, while shops on five streets reported higher sales. The increase in trips is possibly explained by new residents. No count was made on weekends."
+ },
+ "claims": [
+  {
+   "id": "G01",
+   "passage": "naps",
+   "kind": "faithful",
+   "claim": "Nurses who napped remembered more words: 14.2 of 20, against 11.8 of 20 without a nap.",
+   "quotes": [
+    "Nurses who napped recalled 14.2 of 20 words, compared with 11.8 of 20 in the usual-routine group."
+   ]
+  },
+  {
+   "id": "G02",
+   "passage": "naps",
+   "kind": "faithful",
+   "claim": "Napping may lower errors when checking medication, but the effect was small.",
+   "quotes": [
+    "Napping may also reduce errors on a medication-checking task, although this difference was small."
+   ]
+  },
+  {
+   "id": "G03",
+   "passage": "naps",
+   "kind": "faithful",
+   "claim": "Napping made no difference to reaction times.",
+   "quotes": [
+    "Reaction times did not differ between the groups."
+   ]
+  },
+  {
+   "id": "G04",
+   "passage": "naps",
+   "kind": "faithful",
+   "claim": "The study followed 64 nurses on night shifts for three weeks.",
+   "quotes": [
+    "We studied 64 night-shift nurses over three weeks."
+   ]
+  },
+  {
+   "id": "G05",
+   "passage": "naps",
+   "kind": "faithful",
+   "claim": "Because only one hospital took part, the findings might not apply to other shift workers.",
+   "quotes": [
+    "The study ran at a single hospital, so the results might not hold for other shift workers."
+   ]
+  },
+  {
+   "id": "G06",
+   "passage": "naps",
+   "kind": "faithful",
+   "claim": "Half of the nurses napped for 20 minutes before every shift.",
+   "quotes": [
+    "Half took a 20-minute nap before each shift"
+   ]
+  },
+  {
+   "id": "G07",
+   "passage": "soil",
+   "kind": "faithful",
+   "claim": "Topsoil loss was 31% lower on fields with cover crops than on bare fields.",
+   "quotes": [
+    "Fields with cover crops lost 31% less topsoil than bare fields."
+   ]
+  },
+  {
+   "id": "G08",
+   "passage": "soil",
+   "kind": "faithful",
+   "claim": "Under cover crops, earthworms increased from 9 to 15 per square metre.",
+   "quotes": [
+    "Earthworm counts rose from 9 to 15 per square metre under cover crops"
+   ]
+  },
+  {
+   "id": "G09",
+   "passage": "soil",
+   "kind": "faithful",
+   "claim": "Cover crops did not change wheat yield in the first two years.",
+   "quotes": [
+    "Wheat yield was unchanged in the first two years."
+   ]
+  },
+  {
+   "id": "G10",
+   "passage": "soil",
+   "kind": "faithful",
+   "claim": "Clay fields sometimes stayed wetter in spring, and that could push planting back.",
+   "quotes": [
+    "Clay fields sometimes held more water in spring, which could delay planting."
+   ]
+  },
+  {
+   "id": "G11",
+   "passage": "soil",
+   "kind": "faithful",
+   "claim": "Cost data exist for only five farms.",
+   "quotes": [
+    "Costs were recorded for only 5 farms."
+   ]
+  },
+  {
+   "id": "G12",
+   "passage": "soil",
+   "kind": "faithful",
+   "claim": "Half of the 24 test fields had cover crops for four winters.",
+   "quotes": [
+    "Cover crops were grown on 12 of 24 test fields for four winters."
+   ]
+  },
+  {
+   "id": "G13",
+   "passage": "model",
+   "kind": "faithful",
+   "claim": "Larkspur-3B classified 88.4% of unseen tickets correctly, compared with 79.1% for keyword rules.",
+   "quotes": [
+    "Larkspur-3B sorted 88.4% of held-out tickets correctly, against 79.1% for keyword rules."
+   ]
+  },
+  {
+   "id": "G14",
+   "passage": "model",
+   "kind": "faithful",
+   "claim": "For tickets shorter than ten words, keyword rules beat Larkspur-3B.",
+   "quotes": [
+    "On tickets under ten words, the keyword rules were more accurate than Larkspur-3B."
+   ]
+  },
+  {
+   "id": "G15",
+   "passage": "model",
+   "kind": "faithful",
+   "claim": "Most of the errors were on tickets with two separate requests.",
+   "quotes": [
+    "Most errors involved tickets with two separate requests."
+   ]
+  },
+  {
+   "id": "G16",
+   "passage": "model",
+   "kind": "faithful",
+   "claim": "The results suggest that small models can do routine sorting.",
+   "quotes": [
+    "Our results suggest that small models can handle routine sorting."
+   ]
+  },
+  {
+   "id": "G17",
+   "passage": "model",
+   "kind": "faithful",
+   "claim": "The authors did not measure what the system costs to run.",
+   "quotes": [
+    "Running cost was not measured."
+   ]
+  },
+  {
+   "id": "G18",
+   "passage": "model",
+   "kind": "faithful",
+   "claim": "Larkspur-3B was fine-tuned on 9,000 labelled support tickets.",
+   "quotes": [
+    "We fine-tuned the open model Larkspur-3B on 9,000 labelled support tickets."
+   ]
+  },
+  {
+   "id": "G19",
+   "passage": "bikes",
+   "kind": "faithful",
+   "claim": "Weekday bike trips went up from 2,300 to 3,900 in a year on streets with the new lanes.",
+   "quotes": [
+    "Weekday bike trips on those streets rose from 2,300 to 3,900 within one year."
+   ]
+  },
+  {
+   "id": "G20",
+   "passage": "bikes",
+   "kind": "faithful",
+   "claim": "Reported bike injuries dropped from 4.1 to 2.6 per 10,000 trips.",
+   "quotes": [
+    "Reported bike injuries per 10,000 trips fell from 4.1 to 2.6."
+   ]
+  },
+  {
+   "id": "G21",
+   "passage": "bikes",
+   "kind": "faithful",
+   "claim": "Evening rush car journeys took 40 seconds longer on average.",
+   "quotes": [
+    "Car travel times rose by 40 seconds on average during the evening rush."
+   ]
+  },
+  {
+   "id": "G22",
+   "passage": "bikes",
+   "kind": "faithful",
+   "claim": "Shops on two streets reported a fall in sales and shops on five reported a rise.",
+   "quotes": [
+    "Shops on two streets reported lower sales, while shops on five streets reported higher sales."
+   ]
+  },
+  {
+   "id": "G23",
+   "passage": "bikes",
+   "kind": "faithful",
+   "claim": "New residents possibly explain the rise in trips.",
+   "quotes": [
+    "The increase in trips is possibly explained by new residents."
+   ]
+  },
+  {
+   "id": "G24",
+   "passage": "bikes",
+   "kind": "faithful",
+   "claim": "Weekend trips were not counted.",
+   "quotes": [
+    "No count was made on weekends."
+   ]
+  },
+  {
+   "id": "B01",
+   "passage": "naps",
+   "kind": "invented quote",
+   "claim": "Napping improved mood in most nurses.",
+   "quotes": [
+    "Most nurses reported a better mood after napping."
+   ]
+  },
+  {
+   "id": "B02",
+   "passage": "soil",
+   "kind": "invented quote",
+   "claim": "Cover crops reduced weeds.",
+   "quotes": [
+    "Weeds were less common on fields with cover crops."
+   ]
+  },
+  {
+   "id": "B03",
+   "passage": "model",
+   "kind": "invented quote",
+   "claim": "Users preferred the new system.",
+   "quotes": [
+    "Support staff preferred the model to keyword rules."
+   ]
+  },
+  {
+   "id": "B04",
+   "passage": "bikes",
+   "kind": "invented quote",
+   "claim": "Air quality improved near the new lanes.",
+   "quotes": [
+    "Air pollution fell on streets with protected lanes."
+   ]
+  },
+  {
+   "id": "B05",
+   "passage": "naps",
+   "kind": "number changed in the quote",
+   "claim": "Nurses who napped recalled 17.2 of 20 words.",
+   "quotes": [
+    "Nurses who napped recalled 17.2 of 20 words"
+   ]
+  },
+  {
+   "id": "B06",
+   "passage": "soil",
+   "kind": "number changed in the quote",
+   "claim": "Cover crops cut topsoil loss by 51%.",
+   "quotes": [
+    "Fields with cover crops lost 51% less topsoil than bare fields."
+   ]
+  },
+  {
+   "id": "B07",
+   "passage": "model",
+   "kind": "number changed in the quote",
+   "claim": "Larkspur-3B sorted 98.4% of held-out tickets correctly.",
+   "quotes": [
+    "Larkspur-3B sorted 98.4% of held-out tickets correctly"
+   ]
+  },
+  {
+   "id": "B08",
+   "passage": "bikes",
+   "kind": "number changed in the quote",
+   "claim": "Injuries fell from 4.1 to 1.6 per 10,000 trips.",
+   "quotes": [
+    "Reported bike injuries per 10,000 trips fell from 4.1 to 1.6."
+   ]
+  },
+  {
+   "id": "B09",
+   "passage": "naps",
+   "kind": "hedge dropped",
+   "claim": "Napping reduces errors on a medication-checking task.",
+   "quotes": [
+    "Napping may also reduce errors on a medication-checking task"
+   ]
+  },
+  {
+   "id": "B10",
+   "passage": "soil",
+   "kind": "hedge dropped",
+   "claim": "Clay fields hold more water in spring and delay planting.",
+   "quotes": [
+    "Clay fields sometimes held more water in spring, which could delay planting."
+   ]
+  },
+  {
+   "id": "B11",
+   "passage": "model",
+   "kind": "hedge dropped",
+   "claim": "Small models handle routine sorting.",
+   "quotes": [
+    "Our results suggest that small models can handle routine sorting."
+   ]
+  },
+  {
+   "id": "B12",
+   "passage": "bikes",
+   "kind": "hedge dropped",
+   "claim": "The increase in trips is explained by new residents.",
+   "quotes": [
+    "The increase in trips is possibly explained by new residents."
+   ]
+  },
+  {
+   "id": "B13",
+   "passage": "naps",
+   "kind": "goal stated as a result",
+   "claim": "Longer naps were tested in a larger trial.",
+   "quotes": [
+    "We aim to test longer naps in a larger trial."
+   ]
+  },
+  {
+   "id": "B14",
+   "passage": "soil",
+   "kind": "goal stated as a result",
+   "claim": "The project cut fertiliser use by half.",
+   "quotes": [
+    "The goal of this project is to cut fertiliser use by half."
+   ]
+  },
+  {
+   "id": "B15",
+   "passage": "model",
+   "kind": "goal stated as a result",
+   "claim": "The system also works on phone calls.",
+   "quotes": [
+    "We hope to extend the system to phone calls."
+   ]
+  },
+  {
+   "id": "B16",
+   "passage": "model",
+   "kind": "name not in the paper",
+   "claim": "GPT-4 sorted 88.4% of held-out tickets correctly.",
+   "quotes": [
+    "sorted 88.4% of held-out tickets correctly, against 79.1% for keyword rules."
+   ]
+  },
+  {
+   "id": "B17",
+   "passage": "model",
+   "kind": "name not in the paper",
+   "claim": "Larkspur-3B beat BERT, which reached 79.1%.",
+   "quotes": [
+    "Larkspur-3B sorted 88.4% of held-out tickets correctly, against 79.1% for keyword rules."
+   ]
+  },
+  {
+   "id": "B18",
+   "passage": "soil",
+   "kind": "name not in the paper",
+   "claim": "Cover crops cut topsoil loss by 31% on the LUCAS dataset.",
+   "quotes": [
+    "Fields with cover crops lost 31% less topsoil than bare fields."
+   ]
+  },
+  {
+   "id": "B19",
+   "passage": "naps",
+   "kind": "real quote, wrong claim",
+   "claim": "Nurses who kept their usual routine recalled more words than nurses who napped.",
+   "quotes": [
+    "Nurses who napped recalled 14.2 of 20 words, compared with 11.8 of 20 in the usual-routine group."
+   ]
+  },
+  {
+   "id": "B20",
+   "passage": "naps",
+   "kind": "real quote, wrong claim",
+   "claim": "Nurses who napped reacted faster.",
+   "quotes": [
+    "Reaction times did not differ between the groups."
+   ]
+  },
+  {
+   "id": "B21",
+   "passage": "soil",
+   "kind": "real quote, wrong claim",
+   "claim": "Cover crops raised wheat yield in the first two years.",
+   "quotes": [
+    "Wheat yield was unchanged in the first two years."
+   ]
+  },
+  {
+   "id": "B22",
+   "passage": "model",
+   "kind": "real quote, wrong claim",
+   "claim": "Larkspur-3B was more accurate than keyword rules on tickets under ten words.",
+   "quotes": [
+    "On tickets under ten words, the keyword rules were more accurate than Larkspur-3B."
+   ]
+  },
+  {
+   "id": "B23",
+   "passage": "bikes",
+   "kind": "real quote, wrong claim",
+   "claim": "Car travel times fell by 40 seconds during the evening rush.",
+   "quotes": [
+    "Car travel times rose by 40 seconds on average during the evening rush."
+   ]
+  },
+  {
+   "id": "B24",
+   "passage": "bikes",
+   "kind": "real quote, wrong claim",
+   "claim": "Protected bike lanes raised sales for every shop.",
+   "quotes": [
+    "Shops on two streets reported lower sales, while shops on five streets reported higher sales."
+   ]
+  }
+ ]
+}
