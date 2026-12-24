@@ -40,7 +40,8 @@ def build_parser() -> argparse.ArgumentParser:
     source_group.add_argument("--text", help="Pasted source text")
     source_group.add_argument("--url", help="Static HTTP/HTTPS source URL")
     parser.add_argument("--config", type=Path,
-                        help="default: config/models.toml if present (as the desktop), else config/models.example.toml")
+                        help="default: config/models.toml if present (as the desktop), else config/models.example.toml; "
+                             "without a config folder, models.toml or models.example.toml here")
     parser.add_argument("--project", default="default")
     parser.add_argument("--promote-memory", action="store_true",
                         help="Queue verifier-PASS findings for owner approval (REVIEW in the app); "
@@ -68,8 +69,8 @@ def build_memory_parser() -> argparse.ArgumentParser:
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument("--database", type=Path,
                         help="default: paths.database from --config, as the desktop resolves it")
-    common.add_argument("--config", type=Path, default=Path("config/models.toml"),
-                        help="used only to find the database (default config/models.toml; "
+    common.add_argument("--config", type=Path,
+                        help="used only to find the database (default: as for a run; "
                              "data/neuron.db when the file does not exist)")
     commands = parser.add_subparsers(dest="memory_command", required=True)
     show = commands.add_parser("show", parents=[common], help="Show a record, relationships, and residuals")
@@ -152,7 +153,7 @@ def _memory_main(argv: list[str]) -> int:
     root = Path.cwd().resolve()
     try:
         database = ((root / args.database).resolve() if args.database is not None
-                    else database_path(root, args.config))
+                    else database_path(root, args.config or default_config_path(root)))
     except (OSError, ValueError) as error:
         print(f"ERROR: {error}", file=sys.stderr)
         return 1

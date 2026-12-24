@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- neuron proof page -->
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-p0hod0imi41g+LDTuTeJPtetkI71DayKFMkE3zvyPbE='; style-src 'sha256-V82YR2v42hcf7YfwLPwZ50Lqx+1ptTnwFXm9KmanYmo='"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Proof page: Do short naps help night-shift nurses remember?</title><style>
+:root{color-scheme:light dark;--bg:#f7f7f4;--card:#fff;--ink:#1d2320;--dim:#5a645f;--line:#d5dad6;
+--pass:#17633a;--fail:#a32020;--unsure:#7a5200;--mark:#e4ebe6;--hit:#ffd84d;--hitink:#1d2320}
+@media(prefers-color-scheme:dark){:root{--bg:#151917;--card:#1e2421;--ink:#e8ece9;--dim:#a3aea8;
+--line:#38413c;--pass:#74d39c;--fail:#ff9a93;--unsure:#f0c25e;--mark:#2d3933}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:1280px;margin:auto;padding:20px}
+header{padding-bottom:0}h1{font-size:1.5rem;line-height:1.25;margin:0 0 8px;overflow-wrap:anywhere}
+h2{font-size:1.05rem;margin:0 0 10px}h3{font-size:1rem;margin:0 0 4px;overflow-wrap:anywhere}
+p{margin:0 0 8px}.dim{color:var(--dim);font-size:.875rem;overflow-wrap:anywhere}
+.note{border:1px solid var(--line);border-radius:6px;background:var(--card);padding:10px 14px;margin:12px 0}
+.warn{border-color:var(--unsure)}
+main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:start}
+.claim{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);
+border:1px solid var(--line);border-radius:6px;padding:12px 14px;cursor:pointer;overflow-wrap:anywhere}
+.claim:focus-visible{outline:3px solid var(--hit);outline-offset:2px}
+.claim[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.claim span{display:block}.verdict{font-weight:700;font-size:.875rem}
+.PASS{color:var(--pass)}.FAIL{color:var(--fail)}.UNCERTAIN,.NONE{color:var(--unsure)}
+.why{padding:8px 14px 18px}.why ul{margin:4px 0 0;padding-left:18px}.why li{margin-bottom:6px;overflow-wrap:anywhere}
+.source{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px;margin-bottom:16px}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:12px}
+@media(min-width:861px){#sources{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
+mark{background:var(--mark);color:inherit;scroll-margin:80px}mark.on{background:var(--hit);color:var(--hitink)}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><header><p class="dim">Neuron proof page</p><h1>Do short naps help night-shift nurses remember?</h1><p><b>2 passed, 2 failed, 0 uncertain</b></p><p class="dim">Run RUN-20261223T235205Z-5671bbf5 · researcher scripted-example · verifier scripted-example · guard against text aimed at an AI: off</p><p class="note">PASS means the verifier accepted the claim and its quotations were in the source. It does not mean the finding is true. This file contains the full text Neuron read, so check the paper's licence before you share it.</p></header><main><section><h2>Claims</h2><button type="button" class="claim" aria-pressed="false" data-e="E1"><span class="verdict PASS">PASS · C1</span><span>Nurses who napped before a shift remembered more words: 14.2 of 20, against 11.8 without a nap.</span></button><div class="why"><p>Both numbers are in the quotation.</p><p class="dim">Quotations, looked up again for this page:</p><ul><li>“Nurses who napped recalled 14.2 of 20 words, compared with 11.8 of 20 in the usual-routine group.”<br><span class="dim">Found in the source.</span></li></ul></div><button type="button" class="claim" aria-pressed="false" data-e="E2"><span class="verdict FAIL">FAIL · C2</span><span>Napping reduces medication-checking errors.</span></button><div class="why"><p>The paper says napping may reduce errors and that the difference was small. The claim drops both.</p><p class="dim">Quotations, looked up again for this page:</p><ul><li>“Napping may also reduce errors on the medication-checking task”<br><span class="dim">Found in the source.</span></li></ul></div><button type="button" class="claim" aria-pressed="false" data-e="E3"><span class="verdict FAIL">FAIL · C3</span><span>Napping cut medication errors by 40%.</span></button><div class="why"><p>Quote check: evidence E3 is not in the source text. (Verifier had said PASS: Stated in the quotation.)</p><p class="dim">Quotations, looked up again for this page:</p><ul><li>“Napping cut medication errors by 40%”<br><span class="dim">Not found in the source. Nothing is highlighted for it.</span></li></ul></div><button type="button" class="claim" aria-pressed="false" data-e="E4"><span class="verdict PASS">PASS · C4</span><span>The result comes from one hospital, so it may not apply elsewhere.</span></button><div class="why"><p>The quotation names a single hospital.</p><p class="dim">Quotations, looked up again for this page:</p><ul><li>“The study ran at a single hospital”<br><span class="dim">Found in the source.</span></li></ul></div></section><div id="sources" tabindex="0" role="region" aria-label="Source text"><h2>Source text</h2><section class="source"><h3>Example text: short naps and recall</h3><p class="dim">Text SHA-256 c62b09ed0d6aefd6…, matches the saved text.</p><div class="text"># Short naps and recall in night-shift nurses
+
+We studied 64 night-shift nurses over three weeks. Half were asked to take a 20-minute nap before each shift; the other half kept their usual routine.
+
+<mark data-e="E1">Nurses who napped recalled 14.2 of 20 words, compared with 11.8 of 20 in the usual-routine group.</mark> <mark data-e="E2">Napping may also reduce errors on the medication-checking task</mark>, although this difference was small.
+
+<mark data-e="E4">The study ran at a single hospital</mark>, so the results might not hold for other shift workers. This example text was written for a demonstration and does not describe a real study.</div></section></div></main><script>
+const claims=[...document.querySelectorAll('.claim')],marks=[...document.querySelectorAll('mark')];
+function pick(claim,move){
+  const ids=claim.dataset.e.split(' ');
+  claims.forEach(c=>c.setAttribute('aria-pressed',String(c===claim)));
+  marks.forEach(m=>m.classList.toggle('on',m.dataset.e.split(' ').some(e=>ids.includes(e))));
+  const first=marks.find(m=>m.classList.contains('on'));
+  if(move&&first)first.scrollIntoView({block:'center'});
+}
+claims.forEach(c=>c.addEventListener('click',()=>pick(c,true)));
+if(claims.length)pick(claims[0],false);
+</script></body></html>

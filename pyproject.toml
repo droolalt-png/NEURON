@@ -21,6 +21,8 @@ test = ["pytest>=8"]
 [project.scripts]
 neuron-run = "neuron_workbench.offline:main"
 neuron-cite = "neuron_workbench.sentence_evidence:main"
+neuron-proof = "neuron_workbench.proof_page:main"
+neuron-planted = "neuron_workbench.planted:main"
 neuron-workbench = "neuron_workbench.cli:main"
 
 [tool.setuptools.packages.find]

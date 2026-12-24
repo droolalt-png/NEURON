@@ -158,5 +158,16 @@ class CliTests(unittest.TestCase):
             self.assertEqual(default_config_path(root), Path("config/models.toml"))
         self.assertIsNone(build_parser().parse_args(["q", "--sources", "s.json"]).config)
 
+    def test_run_finds_settings_at_the_top_of_a_checkout_without_a_config_folder(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "models.example.toml").write_text("", encoding="utf-8")
+            self.assertEqual(default_config_path(root), Path("models.example.toml"))
+            (root / "models.toml").write_text("", encoding="utf-8")
+            self.assertEqual(default_config_path(root), Path("models.toml"))
+            (root / "config").mkdir()   # the full app's layout always wins
+            (root / "config" / "models.example.toml").write_text("", encoding="utf-8")
+            self.assertEqual(default_config_path(root), Path("config/models.example.toml"))
+
 if __name__ == "__main__":
     unittest.main()

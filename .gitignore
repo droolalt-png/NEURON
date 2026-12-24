@@ -9,3 +9,5 @@ dist/
 runs/
 cache/
 data/
+# Your own model settings, copied from models.example.toml
+/models.toml
